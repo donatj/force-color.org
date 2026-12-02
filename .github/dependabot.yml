@@ -3,7 +3,7 @@ updates:
   - package-ecosystem: npm
     directory: "/"
     schedule:
-      interval: monthly
+      interval: quarterly
     open-pull-requests-limit: 6
 
   - package-ecosystem: "github-actions"
