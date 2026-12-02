@@ -6,7 +6,7 @@
   "license": "MIT",
   "devDependencies": {
     "csv-to-markdown-table": "^2.1.0",
-    "marked": "^18.1.2",
+    "marked": "^18.3.0",
     "sass": "^1.108.2"
   }
 }
